@@ -1,11 +1,11 @@
 {
   "id": "theme-pluto",
   "name": "Pluto",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "apiVersion": 26,
   "entry": "plugin.js",
   "icon": "icon.png",
-  "description": "Pluto: un tema cian neón y negro tinta para Kino (negro tinta profundo, acentos cian turquesa #007A87 y #00E5FF, foco luminoso, héroe enmarcado y riel flotante, logo propio) / A neon-cyan and ink-black Kino app theme, Pluto TV & Tubi-inspired. Unofficial.",
+  "description": "Pluto: tema negro tinta y cian neón inspirado en Pluto TV y Tubi con acentos #007A87 / #00E5FF, foco luminoso y logotipo kino tv con emblema circular. No oficial. / Pluto: ink-black & neon-cyan theme inspired by Pluto TV & Tubi with #007A87 accents and kino tv badge logo. Unofficial.",
   "author": "ElCompitaDanny",
   "hosts": [],
   "categories": [
@@ -47,19 +47,19 @@
         "angle": 165
       },
       "shape": {
-        "cardRadius": 10,
-        "channelRadius": 10,
-        "buttonRadius": 18,
-        "chipRadius": 18,
-        "dialogRadius": 16,
-        "inputRadius": 18,
+        "cardRadius": 12,
+        "channelRadius": 12,
+        "buttonRadius": 20,
+        "chipRadius": 20,
+        "dialogRadius": 18,
+        "inputRadius": 20,
         "dialogBorder": 1,
         "menuBorder": 1,
         "headerBorder": 1,
         "cardBorder": 1,
         "panelBorder": 1,
-        "heroRadius": 14,
-        "railItemRadius": 10
+        "heroRadius": 16,
+        "railItemRadius": 12
       },
       "typography": {
         "scale": 1.0,
@@ -86,14 +86,6 @@
       "experience": "full",
       "pluginColors": "respect",
       "adjustable": {
-        "colors.accent": {
-          "swatches": [
-            "#007A87",
-            "#007380",
-            "#027A8A",
-            "#006D7A"
-          ]
-        },
         "shape.cardRadius": {
           "min": 4,
           "max": 18
@@ -223,8 +215,8 @@
           "rail": "floating"
         },
         "shape": {
-          "heroRadius": 14,
-          "railItemRadius": 10
+          "heroRadius": 16,
+          "railItemRadius": 12
         },
         "surfaces": {
           "rail": {
@@ -252,6 +244,17 @@
               "alpha": 0.45
             }
           },
+          "focus": {
+            "stroke": {
+              "width": 2,
+              "color": "#FFFFFF"
+            },
+            "glow": {
+              "color": "#22D3EE",
+              "radius": 14,
+              "alpha": 0.45
+            }
+          },
           "hero": {
             "stroke": {
               "width": 1,
@@ -274,7 +277,7 @@
       "phone": {
         "shape": {
           "cardRadius": 12,
-          "buttonRadius": 18
+          "buttonRadius": 20
         },
         "surfaces": {
           "button": {
@@ -348,25 +351,29 @@
       "logo": {
         "wordmark": {
           "size": [
-            236,
-            80
+            248,
+            78
           ],
           "paths": [
             {
-              "d": "M 38 14 Q 62 14 62 38 Q 62 62 38 62 Q 14 62 14 38 Q 14 14 38 14 Z M 38 22 Q 22 22 22 38 Q 22 54 38 54 Q 54 54 54 38 Q 54 22 38 22 Z M 33 29 L 47 38 L 33 47 Z",
-              "fill": "#00E5FF"
-            },
-            {
-              "d": "M 76 16 H 86 V 42 L 100 30 H 111 L 95 44 L 112 62 H 100 L 86 47 V 62 H 76 Z M 118 30 H 128 V 62 H 118 Z",
+              "d": "M 12 14 H 23.5 V 36.5 L 38 23 H 51.5 L 35 38 L 52.5 59 H 39.5 L 23.5 41 V 59 H 12 Z M 58.5 23 H 69.5 V 59 H 58.5 Z",
               "fill": "textPrimary"
             },
             {
-              "d": "M 140 62 V 30 H 150 V 34 Q 155 29 162 29 Q 174 29 174 42 V 62 H 164 V 44 Q 164 37 157 37 Q 150 37 150 45 V 62 Z M 202 29.5 Q 218.5 29.5 218.5 46 Q 218.5 62.5 202 62.5 Q 185.5 62.5 185.5 46 Q 185.5 29.5 202 29.5 Z M 202 38 Q 194 38 194 46 Q 194 54 202 54 Q 210 54 210 46 Q 210 38 202 38 Z",
+              "d": "M 64 9.5 Q 70 9.5 70 15 Q 70 20.5 64 20.5 Q 58 20.5 58 15 Q 58 9.5 64 9.5 Z",
+              "fill": "#FACC15"
+            },
+            {
+              "d": "M 79 59 V 23 H 89.5 V 27.5 Q 94.5 22 103 22 Q 116.5 22 116.5 36.5 V 59 H 105.5 V 38 Q 105.5 31 97.5 31 Q 90 31 90 38.5 V 59 Z M 143 22 Q 162 22 162 41 Q 162 60 143 60 Q 124 60 124 41 Q 124 22 143 22 Z M 143 31 Q 133.5 31 133.5 41 Q 133.5 51 143 51 Q 152.5 51 152.5 41 Q 152.5 31 143 31 Z",
               "fill": "textPrimary"
             },
             {
-              "d": "M 123 15.5 Q 128 15.5 128 20.5 Q 128 25.5 123 25.5 Q 118 25.5 118 20.5 Q 118 15.5 123 15.5 Z",
+              "d": "M 206 13 Q 234 13 234 41 Q 234 69 206 69 Q 178 69 178 41 Q 178 13 206 13 Z M 206 19.5 Q 184.5 19.5 184.5 41 Q 184.5 62.5 206 62.5 Q 227.5 62.5 227.5 41 Q 227.5 19.5 206 19.5 Z",
               "fill": "#00E5FF"
+            },
+            {
+              "d": "M 192 31 H 197.5 V 35 H 202 V 39.5 H 197.5 V 46 Q 197.5 48 199.5 48 H 202 V 52.5 H 198 Q 192 52.5 192 46.5 V 39.5 H 189 V 35 H 192 Z M 204.5 35 H 210.5 L 214 46.5 L 217.5 35 H 223.5 L 217 52.5 H 211 Z",
+              "fill": "textPrimary"
             }
           ]
         },
@@ -377,12 +384,16 @@
           ],
           "paths": [
             {
-              "d": "M 32 4 Q 60 4 60 32 Q 60 60 32 60 Q 4 60 4 32 Q 4 4 32 4 Z M 32 12 Q 12 12 12 32 Q 12 52 32 52 Q 52 52 52 32 Q 52 12 32 12 Z",
+              "d": "M 32 5 Q 59 5 59 32 Q 59 59 32 59 Q 5 59 5 32 Q 5 5 32 5 Z M 32 12 Q 12 12 12 32 Q 12 52 32 52 Q 52 52 52 32 Q 52 12 32 12 Z",
               "fill": "#00E5FF"
             },
             {
-              "d": "M 22 18 H 28 V 31 L 39 18 H 46 L 34 32 L 47 46 H 39 L 28 34 V 46 H 22 Z",
+              "d": "M 17 21 H 22.5 V 25.5 H 27.5 V 30 H 22.5 V 37 Q 22.5 39 24.5 39 H 27.5 V 43.5 H 23 Q 17 43.5 17 37.5 V 30 H 14 V 25.5 H 17 Z M 30 25.5 H 36 L 39.5 37.5 L 43 25.5 H 49 L 42.5 43.5 H 36.5 Z",
               "fill": "textPrimary"
+            },
+            {
+              "d": "M 51 11 Q 55 11 55 15 Q 55 19 51 19 Q 47 19 47 15 Q 47 11 51 11 Z",
+              "fill": "#FACC15"
             }
           ]
         }
